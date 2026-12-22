@@ -22,7 +22,7 @@ Henüz ses yok.
 
 - **Yalnızca v2.0.11.4_build3 firmware'li ONE RS içindir** (kamerada v2.0.11 görünür). Program,
   bellekteki firmware kodunu kontrol eder; uymuyorsa hiçbir şey yazmadan durur.
-- **Tek bir** kamera gövdesinde, 4K Boost lensle denendi. Seninki farklı davranabilir.
+- **Tek bir** kamera gövdesinde, 4K Boost lensle, toplam yarım saat kadar denendi. Seninki farklı davranabilir.
 - Çalışan bir kameranın belleğine yazar. Burada sorun çıkarmadı ama kamerayı dondurabilir ve
   kimse sıfır risk sözü veremez. **Sorumluluk sana aittir**, garantini de etkileyebilir.
 - Karta asla değiştirilmiş firmware dosyası koyma. Bu projenin buna ihtiyacı yok.

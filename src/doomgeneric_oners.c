@@ -4,7 +4,7 @@
  * buffers through /dev/mem. RAM only; nothing here touches flash.
  * How it works and where the addresses come from: docs/HARDWARE.md
  *
- * Copyright (C) 2026 the oners-doom authors. GPL-2.0-or-later, like doomgeneric.
+ * Copyright (C) 2026 the doom-360 authors. GPL-2.0-or-later, like doomgeneric.
  *
  * RTOS memory is only accessed with aligned word/byte accesses, never memcpy.
  * Old 32-bit time syscalls are called directly: kernel 4.9 lacks the time64 ones. */

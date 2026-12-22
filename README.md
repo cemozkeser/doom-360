@@ -22,7 +22,7 @@ There is no sound yet.
 
 - **Only for the ONE RS with firmware v2.0.11.4_build3** (shown as v2.0.11). The program checks
   the firmware code in memory and stops before writing anything if it does not match.
-- Tested on **one** camera body, with the 4K Boost lens. Yours may behave differently.
+- Tested on **one** camera body, with the 4K Boost lens, for about half an hour in total. Yours may behave differently.
 - It writes into the memory of a running camera. That has been harmless here, but it can freeze
   the camera, and nobody can promise it is risk-free. **You do this at your own risk**, and it may
   affect your warranty.

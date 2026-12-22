@@ -20,7 +20,7 @@ finish() {
 	sync
 }
 run() {
-	echo "oners-doom" > "$LOG"
+	echo "doom-360" > "$LOG"
 	if [ ${#SERIAL} -lt 10 ]; then echo "STOP: set SERIAL in doom/doom.conf first" >> "$LOG"; finish; return; fi
 	if ! tr '\0' '\n' < "$MTD8" | grep -qF "$SERIAL"; then echo "STOP: this camera does not have serial $SERIAL" >> "$LOG"; finish; return; fi
 	mkdir -p "$TMP/doomrun" && cp "$D/doom" "$TMP/doomrun/doom" && chmod 755 "$TMP/doomrun/doom" && cd "$TMP/doomrun" || return
