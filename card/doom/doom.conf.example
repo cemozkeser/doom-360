@@ -1,0 +1,8 @@
+# Copy this file to doom.conf and fill in SERIAL.
+SERIAL=""           # full serial number of YOUR camera body (Settings, or the app), e.g. IRBEN...
+DELAY=20            # seconds after power-on before DOOM starts
+PLAY_SECONDS=0      # 0 = play until you press the power button
+GAIN=2.5            # turn sensitivity; a negative number swaps left and right
+SKILL=2             # 1 easiest .. 5 nightmare
+MAP="1 1"           # episode and map; for DOOM II style WADs just the map, like "1"
+WAD=freedoom1.wad   # any doom1/doom/freedoom IWAD placed in this folder

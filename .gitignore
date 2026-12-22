@@ -1,0 +1,8 @@
+build/
+*.wad
+*.bin
+*.elf
+doom.conf
+log*.txt
+*.mp4
+__pycache__/
